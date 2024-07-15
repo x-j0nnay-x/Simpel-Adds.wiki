@@ -1,4 +1,4 @@
-`{
+{
   "type": "minecraft:crafting_shaped",
 
   "pattern": [
@@ -24,4 +24,3 @@
     "count":8
   }
 }
-`
