@@ -1,4 +1,4 @@
-`{
+{
   "type": "simpeladdmod:grinder",
   "ingredients": [
     {
@@ -9,4 +9,4 @@
     "count": 2,
     "item": "simpeladdmod:copperdust" change this to output item
   }
-}`
+}
