@@ -1,0 +1,1 @@
+the repair tool uses a tag to check to see if it can repair an item. if you do not want your item to be repaired add it to the notrepairable tag. data.simpeladdmod.tags.item
